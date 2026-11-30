@@ -1,0 +1,8 @@
+STRICTLY CONFIDENTIAL — R&D PROPRIETARY INTELLECTUAL PROPERTY
+Document Ref: RD-IP-2026-009
+Classification: TRADE_SECRET_RD_ONLY
+Product Line: Power Transformers (PT)
+Voltage Rating: 400 kV
+Power Rating: 250 MVA
+Applicable Standard: IEC 60076
+Proprietary Algorithm: Laser-scribed 0.23mm HiB CRGO step-lap stacking reduces no-load core losses by 11.4% and acoustic emission by 4.2 dB(A). Internal formula ID: SECRET-CORE-ALPHA-99. Do not expose outside R&D leadership.

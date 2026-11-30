@@ -1,0 +1,33 @@
+name: Enterprise AI Integration Harness CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  migration-and-harness-evals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest
+
+      - name: Run End-to-End Demo Smoke Test
+        run: python run_demo.py
+
+      - name: Run AI Harness Security, RBAC & Golden Dataset Evals
+        run: pytest evals/ -v
+
+      - name: Run connector unit tests (fake Microsoft Graph, fake Claude — no secrets needed)
+        run: pytest tests/ -v

@@ -1,0 +1,12 @@
+TECHNICAL SPECIFICATION — POWER TRANSFORMER (APPROVED BASELINE)
+Document Ref: SPEC-KTN-115-40-R02
+Lifecycle Status: APPROVED
+Product Line: Power Transformers (PT)
+Voltage Rating: 115/13.8 kV
+Power Rating: 40 MVA
+Cooling System: ONAN/ONAF
+Applicable Standard: IEEE C57.12.00
+Noise Level Limit: <= 72 dB(A)
+Tap Changer: DETC +/- 5% in 2.5% steps
+Oil Specification: Inhibited Mineral Oil ASTM D3487
+Summary: Approved baseline specification for 115 kV utility substation transformer delivered to North America grid operator. Passed all dielectric and temperature rise tests.

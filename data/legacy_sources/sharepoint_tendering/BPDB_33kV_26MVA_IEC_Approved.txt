@@ -1,0 +1,11 @@
+TECHNICAL SPECIFICATION — DISTRIBUTION POWER TRANSFORMER
+Document Ref: SPEC-BPDB-33-26-R01
+Lifecycle Status: APPROVED
+Product Line: Power Transformers (PT)
+Voltage Rating: 33/11 kV
+Power Rating: 26.66 MVA
+Cooling System: ONAN/ONAF
+Applicable Standard: IEC 60076
+Noise Level Limit: <= 68 dB(A) per IEC 60551
+Tap Changer: OLTC +/- 10%
+Oil Specification: IEC 60296 Mineral Insulating Oil

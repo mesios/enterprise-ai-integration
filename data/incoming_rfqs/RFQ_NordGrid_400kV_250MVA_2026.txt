@@ -1,0 +1,13 @@
+REQUEST FOR QUOTATION (RFQ) — NORDGRID TRANSMISSION SYSTEM OPERATOR
+RFQ Reference: RFQ-NG-2026-400-01
+Customer: NordGrid TSO (Northern Europe)
+Equipment: Three-Phase Power Autotransformer
+Rated Voltage: 400/225 kV
+Rated Power: 250 MVA
+Cooling Mode: ONAN/ONAF/OFAF
+Applicable Standards: IEC 60076, IEC 60076-10, IEC 60137
+Maximum Sound Power Level: <= 63 dB(A) (strict urban substation requirement)
+Tap Changer: On-Load Tap Changer (OLTC), +/- 10%
+High Voltage Bushings: Oil-free RIP Composite required (no porcelain OIP)
+Delivery Requirement: 14 months ex-works (liquidated damages 0.5%/week)
+Loss Capitalization: No-load losses 5,200 EUR/kW; Load losses 1,400 EUR/kW

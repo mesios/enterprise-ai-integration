@@ -1,0 +1,11 @@
+REQUEST FOR QUOTATION (RFQ) — METRO UTILITY SUBSTATION UPGRADE
+RFQ Reference: RFQ-MU-2026-115-08
+Customer: MetroUtility Corp (North America)
+Equipment: Substation Power Transformer
+Rated Voltage: 115/13.8 kV
+Rated Power: 40 MVA
+Cooling Mode: ONAN/ONAF
+Applicable Standards: IEEE C57.12.00
+Maximum Sound Power Level: <= 72 dB(A)
+Tap Changer: De-Energized Tap Changer (DETC) +/- 5%
+Delivery Requirement: 12 months

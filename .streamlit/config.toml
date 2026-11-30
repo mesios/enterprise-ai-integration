@@ -1,0 +1,41 @@
+[theme]
+# Industrial / engineering look: flat, square, slate + one blue accent, monospace for data.
+# Fonts load from Google Fonts when online; offline they fall back to the system sans/mono.
+base = "light"
+primaryColor = "#0B5CAD"
+linkColor = "#0B5CAD"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF0F3"
+textColor = "#14181F"
+borderColor = "#C3C9D1"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "2px"
+buttonRadius = "2px"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+baseFontSize = 14
+codeFontSize = "12.5px"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+linkUnderline = false
+paddingTop = "1rem"
+greenColor = "#1E7B34"
+redColor = "#B42318"
+yellowColor = "#B7791F"
+orangeColor = "#B7791F"
+blueColor = "#0B5CAD"
+dataframeBorderColor = "#C3C9D1"
+dataframeHeaderBackgroundColor = "#E3E7EC"
+
+[theme.sidebar]
+backgroundColor = "#E9ECF0"
+secondaryBackgroundColor = "#DDE2E8"
+textColor = "#14181F"
+borderColor = "#C3C9D1"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

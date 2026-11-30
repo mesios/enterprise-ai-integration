@@ -1,0 +1,12 @@
+APPROVED TENDER REFERENCE — 400 kV GRID AUTOTRANSFORMER
+Document Ref: TND-GRD-400-250-2025
+Lifecycle Status: APPROVED
+Product Line: Power Transformers (PT)
+Voltage Rating: 400/225 kV
+Power Rating: 250 MVA
+Cooling System: ONAN/ONAF/OFAF
+Applicable Standard: IEC 60076
+Noise Level Limit: <= 65 dB(A) per IEC 60076-10
+Tap Changer: OLTC Vacuum Type +/- 10% (17 steps)
+Reference BOM: BOM-PT-400-250-V2
+Commercial Notes: Awarded contract for European TSO. Strict penalty clauses on no-load losses (4500 EUR/kW) and delivery delay (0.5% per week). Requires low-noise acoustic enclosure or oversized low-flux CRGO core to meet 65 dB(A).

@@ -1,0 +1,8 @@
+SUPPLIER TECHNICAL BULLETIN — HIGH VOLTAGE BUSHINGS
+Document Ref: SUP-BSH-2026-04
+Lifecycle Status: APPROVED
+Product Line: Power Transformers (PT)
+Voltage Rating: 400 kV
+Power Rating: 250 MVA
+Applicable Standard: IEC 60137
+Notice: Legacy OIP 400kV bushing (Part BSH-400-OIP-R1) is officially discontinued due to porcelain insulator lead times (> 42 weeks). All new 400 kV tenders must specify RIP Composite Bushing BSH-400-RIP-R3 (lead time 16 weeks, oil-free, explosion-proof).

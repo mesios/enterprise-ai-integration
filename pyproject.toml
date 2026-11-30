@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-ai-integration-harness"
+version = "1.0.0"
+description = "Enterprise AI Integration Harness for Industrial Tendering, Engineering & R&D (Migration ETL, Doc Hub, PLM, Temporal Second Brain, CAD Automation, MCP & CI Evals)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["evals", "tests"]
